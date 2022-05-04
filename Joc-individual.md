@@ -1,0 +1,1 @@
+Un cop més, no hauria pogut fer el que he fet amb ajuda de companys, però he notat una considerable millora. Entenc molt millor el codi i com funciona cada part, cada variable, etc. He notat que a més estic aprofitant coneixements d'assignatures fetes prèviament. En general, content amb el meu progrés.
